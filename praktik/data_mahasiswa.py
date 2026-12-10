@@ -17,7 +17,7 @@ data_mahasiswa = {
     "A005": {"nama": "Eka", "kelas": "A", "nilai": 88} 
 }
 
-nim = "A999"
+nim = "A003"
 hasil = cari_mahasiswa (data_mahasiswa, nim)
 
 if hasil is not None:
