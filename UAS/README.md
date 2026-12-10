@@ -1,16 +1,19 @@
 ## TUJUAN PROGRAM
-Tujuan kode program Python ini adalah merapikan dan menstandarkan input nama mahasiswa serta kode kelas agar formatnya konsisten, lalu menampilkan informasi tambahan berupa jumlah kata dan inisial nama.
+Memodelkan data pendidikan menggunakan dictionary dan pasangan key-value. Program dimaksudkan agar data dapat tersusun dengan rapih dan dapat dipahami maknanya secara baik.
 
 ## LANGKAH-LANGKAH ALGORITMA
-1. Program menerima input data berupa nama mahasiswa nda kode mahasiswa
-2. Program merapihkan input data dengan menghapus spasi berlebih dan menjadikan huruf di awal kata menjadi kapital
-3. program membuat inisial atau singkatan dari sebuah nama
-4. Program merapikan teks kode, mengubahnya menjadi huruf kapital semua, lalu menggabungkan bagian-bagian katanya dengan tanda hubung (-).
-5. program menampilkan nama bersih, kode kelas, jumlah kata, dan inisial mahasiswa.
+1. program menambahkan data dengan key nim yaitu A006
+2. program menghapus data tambahan dengan fungsi del
+3. program mengubah data berdasarkan key nim A002 untuk sub-key nilai menjadi 85
+4. program memeriksa nilai variabel hasil apaka ada atau tidak dan menampilkan pesan yang sesuai
+5. program menampilkan hasil pencarian data berdasarkan key yang diberikan
+6. program menampilkan keseluruhan data secara berurutan dan rapih
 
 ## CONTOH MASUKKAN DAN KELUARAN
-| Input Nama | Input Kode | keluaran | 
+| Kasus | Input/aksi | keluaran | 
 | :--- | :--- | :--- | :--- | :--- |
-| fATHIYYAH mUTHMAINNAH | kelas b | Fathiyyah Muthmainnah \| KELAS-B \| FM | Fathiyyah Muthmainnah \| KELAS-B \| FM | 
-| BUDI | pmtk 01 | Budi \| PMTK-01 \| B | Budi \| PMTK-01 \| B |
-| siti nur aisyah | kelas c | Siti Nur Aisyah \| KELAS-C \| SNA | Siti Nur Aisyah \| KELAS-C \| SNA | 
+| Pencarian tersedia | A003 | Data Citra ditampilkan | 
+| Pencarian tidak tersedia | A999 | Pesan 'Data tidak ditemukan' | 
+| Pembaruan nilai | A002 menjadi 82 | Nilai A002 berubah menjadi 82 | 
+| Penambahan data | A006 | Key A006 tersedia setelah ditambahkan | 
+| Rekap | items() | Semua NIM dan data tampil | 

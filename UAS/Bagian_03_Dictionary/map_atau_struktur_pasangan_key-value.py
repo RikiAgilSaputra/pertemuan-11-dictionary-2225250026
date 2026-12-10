@@ -1,22 +1,37 @@
-print ("NORMALISASI DATA MAHASISWA")
-def normalisasi_nama (nama):
-    return " ".join(nama.strip().split()).title()
-def buat_inisial (nama):
-    kata = normalisasi_nama(nama).split()
-    return "".join(k[0]for k in kata)
-def normalisasi_kode (kode):
-    kata = kode.strip().upper().split()
-    return "-".join (kata)
+# map_atau_struktur_pasangan_key-value
+def cari_mahasiswa (data, nim):
+    return data.get(nim)
 
-nama = input ("Nama: ")
-kode = input ("Kode kelas: ")
+def rata_rata_nilai (data):
+    if len (data) == 0:
+        return 0
+    total = 0
+    for info in data.values():
+        total += info ["nilai"]
+    return total / len (data)
 
-nama_bersih = normalisasi_nama(nama)
-kode_bersih = normalisasi_kode (kode)
-inisial = buat_inisial (nama)
-jumlah_kata = len(nama_bersih.split())
+data_mahasiswa = {     
+    "A001": {"nama": "Ayu", "kelas": "A", "nilai": 85},   
+    "A002": {"nama": "Budi", "kelas": "A", "nilai": 78},     
+    "A003": {"nama": "Citra", "kelas": "B", "nilai": 92},     
+    "A004": {"nama": "Deni", "kelas": "B", "nilai": 74},     
+    "A005": {"nama": "Eka", "kelas": "A", "nilai": 88} 
+}
+data_mahasiswa["A006"] = {"nama": "Isma", "kelas": "C", "nilai": 90}
+del data_mahasiswa["A006"]
+data_mahasiswa["A002"]["nilai"] = 82
+def cari_mahasiswa(data, nim):
+    return data.get(nim)
 
-print (f"Nama bersih : {nama_bersih}")
-print (f"Kode kelas  : {kode_bersih} ")
-print (f"Jumlah kata : {jumlah_kata}")
-print (f"Inisial     : {inisial}")
+nim = "A999"
+hasil = cari_mahasiswa (data_mahasiswa, nim)
+
+if hasil is not None:
+    print (f"{nim} : {hasil}")
+else:
+    print("Data tidak ditemukan")
+
+for nim, info in data_mahasiswa.items():
+    print (nim, info)
+print (cari_mahasiswa(data_mahasiswa, "A001"))
+print (f"Rata-rata = {rata_rata_nilai(data_mahasiswa):.2f}")
